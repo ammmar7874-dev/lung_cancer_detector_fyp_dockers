@@ -1,0 +1,9 @@
+fastapi
+a2wsgi
+uvicorn
+python-multipart
+pillow
+google-generativeai
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
